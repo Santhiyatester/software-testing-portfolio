@@ -1,4 +1,0 @@
-This is a sample attachment for Contact Us testing.
-
-Purpose: To verify whether the Contact Us form accepts a file upload.
-Tested by: Automation Test
